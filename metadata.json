@@ -1,0 +1,6 @@
+{
+  "name": "Private Photo Gallery",
+  "description": "A secure, high-fidelity photo gallery for private family and personal photo collections, inspired by Google Photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
